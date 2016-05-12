@@ -1,7 +1,7 @@
 # ApexTools wiki
 
 ## Use cases
-1. Download a set of SF metadata from a SF org to the local drive according to a matching specification
+### 1. Download a set of SF metadata from a SF org to the local drive according to a matching specification
 2. Upload a set of SF metadata from the local drive to a SF org according to a matching specification
 3. Create a matching specification by comparing the contents of the local drive to the contents of a SF org (metadata synchronisation). The matching specification may include instructions to remove metadata.
 4. Transform the directory structure of the local drive independently of the metadata API's required directory layout.
