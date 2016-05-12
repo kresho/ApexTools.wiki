@@ -9,8 +9,8 @@
 6. Run unit tests on org according to a test run specification
 7. Enumerate all test classes and methods on org
 7. Analyse unit tests and code units they test, generate a test run specification based on changes since last save
-8. Transform code transparently during deployment and retrieval based on transformation instructions. Transformation instructions may come from the code itself (asepcts), from a project descriptor or from deployment options.
-9. Continuously monitor the Local drive monitoring and deploy changes automatically. Allow a configurable debouncing delay, so that multiple changes detected in a short time frame can be deployed as a unit.
+8. Transform code transparently during deployment and retrieval based on transformation instructions. Transformation instructions may come from the code itself (aspects), from a project descriptor or from deployment options.
+9. Continuously monitor the Local drive and deploy changes automatically. Allow a configurable debouncing delay, so that multiple changes detected in a short time frame can be deployed as a unit.
 10. Manage credentials. Credentials can come from a user's keychain, a user's protected credentials file, environment variables, etc) 
 11. Analyse code and
     1. identify token type and role (for syntax colouring) 
